@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+
+  --color-brand: #4318ff;
+  --color-brand-purple: #6936f5;
+  --color-brand-light: #e9e3ff;
+  --color-body-text: #68769f;
+  --color-main-heading: #1b2559;
+  --color-footer: #707eae;
+
+  --spacing-6_5: 26px;  
+  --spacing-30: 120px;  
+  --spacing-37_5: 150px;
+
+  --radius-btn: 10px;
+
+  --font-pjs-reg: "PJS-R", sans-serif;
+  --font-pjs-medium: "PJS-M", sans-serif;
+  --font-pjs-extrabold: "PJS-EB", sans-serif;
+}
+
+
+@font-face {
+
+  font-family: "PJS-R";
+
+  src: url("../assets/fonts/PlusJakartaSans-Regular.ttf");
+
+}
+
+@font-face {
+
+  font-family: "PJS-M";
+
+  src: url("../assets/fonts/PlusJakartaSans-Medium.ttf");
+
+}
+
+@font-face {
+
+  font-family: "PJS-EB";
+
+  src: url("../assets/fonts/PlusJakartaSans-ExtraBold.ttf");
+
+}
+@layer base {
+  body {
+    font-family: "PJS-R", sans-serif;
+  }
+  p {
+    color: var(--color-body-text);
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-7 py-4 bg-brand text-white rounded-btn font-semibold transition hover:opacity-90 hover:cursor-pointer hover:scale-105 duration-500;
+  }
+
+  .main-heading {
+  
+    @apply text-4xl lg:text-6xl font-pjs-extrabold text-main-heading;
+  }
+
+  .main-container {
+  
+    @apply max-w-360 my-0 mx-auto px-6 py-15 lg:px-37.5 lg:py-30;
+  }
+
+  .nav-link {
+    @apply text-black transition-colors duration-300;
+    @apply visited:text-footer;
+    @apply hover:text-brand ;
+    @apply active:text-brand-purple ;
+  }
+  .footer-link {
+    @apply text-footer transition-colors duration-300;
+    @apply visited:text-brand;
+    @apply hover:text-brand ;
+    @apply active:text-brand-purple ;
+  }
+
+  .btn-signup {
+    
+    @apply text-brand-purple bg-brand-light py-2 px-4 rounded-btn transition-all ;
+    @apply hover:bg-brand hover:text-white hover:scale-105 duration-500;
+    @apply active:opacity-50;
+  }
+}
+
+
